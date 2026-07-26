@@ -1,4 +1,4 @@
-# **Parking Dect**
+# **Parking Detect**
 
 ![Ox64\_board](https://github.com/user-attachments/assets/95ccf921-083b-4a0c-8ff2-a3b6ef4544fe)
 
